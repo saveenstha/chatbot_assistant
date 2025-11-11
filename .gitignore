@@ -1,0 +1,5 @@
+ai_venv
+ai_venv\*
+
+.env
+
